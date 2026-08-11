@@ -1,0 +1,157 @@
+:root {
+  --color-primary: #0A192F; /* Deep Navy Blue */
+  --color-accent: #00D2FF; /* Electric Blue */
+  --color-bg-white: #FFFFFF;
+  --color-bg-gray: #F8F9FA;
+  --color-text-heading: #0A192F;
+  --color-text-body: #333333; /* Charcoal */
+  --font-sans: 'Inter', 'Roboto', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--color-bg-white);
+  color: var(--color-text-body);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-text-heading);
+  margin-top: 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* Sections */
+section {
+  padding: 6rem 0;
+}
+
+.bg-white {
+  background-color: var(--color-bg-white);
+}
+
+.bg-gray {
+  background-color: var(--color-bg-gray);
+}
+
+/* Hero Section */
+.hero {
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding-top: 4rem;
+}
+
+.logo-container {
+  margin-bottom: 2rem;
+}
+
+.logo-container img {
+  max-width: 200px;
+  height: auto;
+}
+
+.headline {
+  font-size: 3.5rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.05em;
+  line-height: 1.1;
+}
+
+.subheadline {
+  font-size: 1.5rem;
+  font-weight: 400;
+  max-width: 800px;
+  color: var(--color-text-body);
+  margin-bottom: 3rem;
+}
+
+/* Content Blocks */
+.content-block {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.content-block h2 {
+  font-size: 2.5rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.content-block p {
+  font-size: 1.125rem;
+  margin-bottom: 1.5rem;
+}
+
+.highlight {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+/* Contact Section */
+.contact-section {
+  text-align: center;
+}
+
+.contact-info {
+  display: inline-block;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.contact-divider {
+  width: 50px;
+  border: none;
+  border-top: 2px solid var(--color-primary);
+  margin: 0 auto 1.5rem auto;
+}
+
+.contact-info h3 {
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.contact-info .title {
+  color: var(--color-primary);
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.contact-info .subtitle {
+  color: #666;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+}
+
+.contact-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-primary);
+  text-decoration: none;
+  margin-bottom: 0.75rem;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.contact-link:hover {
+  color: var(--color-accent);
+}
+
+.contact-link svg {
+  margin-right: 0.75rem;
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
