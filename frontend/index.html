@@ -16,7 +16,10 @@
             navy: '#0B1F3A',
             electric: '#1FA2E8',
             charcoal: '#3D4450',
-            graybg: '#F7F9FB',
+            herobg: '#F0F7FF',   // Very light blue to match logo
+            graybg: '#F8FAFC',   // Light slate for readability
+            devbg: '#FDFCF8',    // Very subtle warm tint
+            contactbg: '#F3F4F6', // Light neutral gray
           },
           fontFamily: {
             sans: ['Segoe UI', '-apple-system', 'Roboto', 'Arial', 'sans-serif'],
@@ -30,9 +33,9 @@
 <body class="font-sans text-charcoal bg-white antialiased">
 
   <!-- Hero Section -->
-  <section class="py-24 md:py-32 text-center px-6">
-    <div class="max-w-[800px] mx-auto">
-      <img src="/download.png" alt="Claims Intelligence System Logo" class="h-24 md:h-32 mx-auto mb-12" />
+  <section class="pt-8 pb-12 md:pt-12 md:pb-16 text-center px-6 bg-herobg">
+    <div class="max-w-[1200px] mx-auto">
+      <img src="/download.png" alt="Claims Intelligence System Logo" class="h-96 md:h-[512px] w-auto mx-auto mb-8" />
       <h1 class="text-navy text-4xl md:text-5xl font-bold leading-tight mb-8">Smarter Decisions.<br>Lower Claim Costs.
       </h1>
       <p class="text-xl md:text-2xl text-charcoal leading-relaxed">
@@ -43,7 +46,7 @@
   </section>
 
   <!-- What is CIS -->
-  <section class="py-24 bg-graybg px-6">
+  <section class="py-12 md:py-16 bg-graybg px-6">
     <div class="max-w-[800px] mx-auto">
       <div class="space-y-6 text-lg md:text-xl leading-relaxed text-charcoal">
         <p>Claims Intelligence System (CIS) is an intelligent decision and orchestration platform for Property &
@@ -67,7 +70,7 @@
   </section>
 
   <!-- Development Status -->
-  <section class="py-24 bg-white px-6">
+  <section class="py-12 md:py-16 bg-devbg px-6">
     <div class="max-w-[800px] mx-auto">
       <h2 class="text-navy text-3xl font-bold mb-8">Current Development Status</h2>
       <div class="space-y-6 text-lg md:text-xl leading-relaxed text-charcoal">
@@ -83,8 +86,8 @@
   </section>
 
   <!-- Contact -->
-  <section class="pt-12 pb-32 bg-white px-6">
-    <div class="max-w-[800px] mx-auto text-left border-t border-gray-200 pt-16">
+  <section class="pt-12 pb-16 bg-contactbg px-6">
+    <div class="max-w-[800px] mx-auto text-left border-t border-gray-200 pt-12">
       <h2 class="text-navy text-3xl font-bold mb-8">Contact</h2>
       <div class="text-lg md:text-xl leading-relaxed mb-8">
         <p class="font-bold text-navy">Michael Priv</p>
@@ -92,8 +95,7 @@
         <p>Construction & Property Claims Professional</p>
       </div>
       <div class="space-y-4 text-lg md:text-xl">
-        <p><a href="mailto:michael@claimsintelligencesystem.com"
-            class="text-electric hover:underline">michael@claimsintelligencesystem.com</a></p>
+        <p>Contact: <span class="font-medium">michael@claimsintelligencesystem.com</span></p>
         <p>LinkedIn: <a href="https://www.linkedin.com/in/michaelpriv/" target="_blank" rel="noopener noreferrer"
             class="text-electric hover:underline">https://www.linkedin.com/in/michaelpriv/</a></p>
       </div>
